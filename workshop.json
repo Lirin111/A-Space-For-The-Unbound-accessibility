@@ -1,0 +1,79 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Lirin111/LirinsWorkshop/main/catalog/workshop.schema.json",
+  "schemaVersion": 1,
+  "id": "a-space-for-the-unbound-accessibility",
+  "name": "A Space for the Unbound Accessibility",
+  "gameName": "A Space for the Unbound",
+  "repo": "A-Space-For-The-Unbound-accessibility",
+  "description": {
+    "en": "Makes A Space for the Unbound fully accessible for totally blind players, with screen reader speech and spatial audio cues for objects, stealth sections and minigames. MelonLoader is installed automatically.",
+    "pl": "Sprawia, że A Space for the Unbound jest w pełni dostępny dla całkowicie niewidomych graczy, z mową czytnika ekranu i przestrzennymi sygnałami dźwiękowymi dla obiektów, sekcji skradania i minigier. MelonLoader instaluje się automatycznie.",
+    "fr": "Rend A Space for the Unbound entièrement accessible aux joueurs totalement aveugles, avec la synthèse vocale du lecteur d'écran et des repères sonores spatialisés pour les objets, les passages d'infiltration et les mini-jeux. MelonLoader est installé automatiquement.",
+    "zh-Hant": "讓全盲玩家能完整遊玩《A Space for the Unbound》，提供螢幕閱讀器語音，以及物件、潛行段落與小遊戲的空間音效提示。MelonLoader 會自動安裝。"
+  },
+  "stores": {
+    "steam": [
+      "1201270"
+    ],
+    "gog": [
+      "1918442274"
+    ],
+    "epic": []
+  },
+  "gameCheck": {
+    "anyOf": [
+      [
+        "A Space for the Unbound.exe"
+      ]
+    ]
+  },
+  "gameExe": "A Space for the Unbound.exe",
+  "asset": {
+    "include": [
+      "*.zip"
+    ],
+    "exclude": []
+  },
+  "install": {
+    "type": "files",
+    "files": [
+      {
+        "from": "*.dll",
+        "to": "Mods/"
+      }
+    ],
+    "stripTopFolder": true
+  },
+  "loader": {
+    "name": "MelonLoader",
+    "version": "0.7.2",
+    "architecture": "auto",
+    "included": false
+  },
+  "installedCheck": {
+    "files": [
+      "Mods/AsftuAccessibilityMod.dll"
+    ],
+    "knownHashes": [
+      {
+        "file": "Mods/AsftuAccessibilityMod.dll",
+        "sha256": "9130239062799b87886c2f1154aa92f04758c18a88e3d0406b1ae1c914f0f5f9",
+        "version": "1.2.0"
+      },
+      {
+        "file": "Mods/AsftuAccessibilityMod.dll",
+        "sha256": "2a4f906477cf1b571b25607afeb0512c89761f2be18754132c1c4f32f723b709",
+        "version": "1.0.3"
+      },
+      {
+        "file": "Mods/AsftuAccessibilityMod.dll",
+        "sha256": "d3c63d2edfd04bbacd6d0b70c73f078aeb47bc61cd607029221bf9160e7bb340",
+        "version": "1.0.2"
+      }
+    ]
+  },
+  "processNames": [
+    "A Space for the Unbound"
+  ],
+  "readme": "README.html"
+}
